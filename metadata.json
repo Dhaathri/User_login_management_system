@@ -1,0 +1,6 @@
+{
+  "name": "Keystone Auth",
+  "description": "Secure administrator authentication portal and access management console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
